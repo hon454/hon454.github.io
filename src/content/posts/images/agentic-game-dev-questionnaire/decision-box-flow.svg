@@ -37,7 +37,7 @@
 <g font-size="12" fill="#1e293b">
 <rect x="736" y="100" width="168" height="38" rx="6" fill="#ffffff" stroke="#a7f3d0"/><text x="748" y="124">카메라 · AC12</text>
 <rect x="736" y="146" width="168" height="38" rx="6" fill="#ffffff" stroke="#a7f3d0"/><text x="748" y="170">몸 충돌 · 구현 뒤 비교</text>
-<rect x="736" y="192" width="168" height="38" rx="6" fill="#ffffff" stroke="#a7f3d0"/><text x="748" y="216">패턴 · 승인</text>
+<rect x="736" y="192" width="168" height="38" rx="6" fill="#ffffff" stroke="#a7f3d0"/><text x="748" y="216">패턴</text>
 </g>
 <line x1="820" y1="250" x2="820" y2="300" stroke="#b45309" stroke-width="1.6" marker-end="url(#ar)"/>
 <rect x="720" y="304" width="200" height="66" rx="10" fill="#fffbeb" stroke="#fcd34d"/>

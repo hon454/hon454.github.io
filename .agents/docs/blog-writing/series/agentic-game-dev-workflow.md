@@ -91,7 +91,7 @@ TL;DR:
 | 순번 | 글 | 상태 |
 |---|---|---|
 | 1 | 촬영 시스템 | 게시(`agentic-game-dev-visual-review-capture.md`) |
-| 2 | 질문지와 결정함 | 초안(PR 317) |
+| 2 | 질문지와 결정함 | 게시(`agentic-game-dev-questionnaire-decision-box.md`) |
 | 3 | 진행판과 코디네이터 | 쓰기 전 |
 | 4 | 엔진 밖에서 먼저 본다 | 선행 작업 대기 |
 

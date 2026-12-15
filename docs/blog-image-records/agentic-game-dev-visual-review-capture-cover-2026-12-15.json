@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "post": "src/content/posts/agentic-game-dev-visual-review-capture.md",
+  "scope": "cover",
+  "tool": "chatgpt-web",
+  "userDirection": "ChatGPT로만 후보 두 장을 만들고 사용자가 고른다. 다른 게임의 이름·캐릭터·화면과 프로젝트 이름을 넣지 않는다.",
+  "asset": "src/assets/images/posts/agentic-game-dev-visual-review-capture-cover.webp",
+  "dimensions": {
+    "width": 1600,
+    "height": 900
+  },
+  "references": [
+    "public/assets/images/logo/steady-spiral-color.png",
+    "src/assets/images/posts/replication-rpc-ordering-cover.webp"
+  ],
+  "concept": "바닥 높이 시점에서 얼굴과 장비가 없는 마네킹의 디딘 발을 Steady Spiral 달팽이가 낮은 삼각대 카메라로 찍고, 자는 옆에 내려놓았다. 발 미끄러짐의 외관을 수치 대신 영상으로 본다는 내용만 표현한다. 촬영 도구의 구도 종류, 프레임 조건, 재촬영 같은 세부는 다루지 않는다.",
+  "differentiation": "최근 커버 다섯 장(ai-mtb-coach 3편, interview-review-rapid-fire-sync, hermes-agent-secondhand-bump)과 견줘 카메라(바닥 높이 시점)와 배치(큰 전경 소품과 뒤쪽 캐릭터의 전경·배경 대비)를 다르게 잡았다.",
+  "candidates": [
+    {
+      "name": "A",
+      "tool": "chatgpt-web",
+      "size": "1672×941",
+      "selected": true,
+      "prompt": "Generate an image. Create a 16:9 cover illustration for a blog post about judging how a game character's animation looks by filming it under the same conditions every time, instead of measuring it with numbers. The attached image of a single green snail with a lime spiral shell is the character reference. Keep its identity exactly: dark green body, lime-green spiral shell, two round antennae, ivory eyes, small mouth, chunky rounded proportions. The attached clay scene with envelopes defines only the rendering style: soft clay-like 3D, warm ivory background, soft lighting, grounded shadows, simple rounded props. Do not copy its envelopes, numbers, paths or question mark. Scene: the camera sits at floor level, very low, looking across a plain ivory studio floor. In the foreground, slightly left of center, are the lower legs and feet of a plain, featureless clay mannequin caught mid-stride, one foot planted flat on the floor and the other lifting off; the mannequin is cut off at the knees by the top of the frame and has no face, armor, weapon or costume. A little behind it, right of center and in sharp focus, the snail crouches low behind a small rounded clay movie camera on a short tripod, one eye pressed to the viewfinder, the lens aimed straight at the planted foot; a small red recording light glows on the camera. A small clay ruler lies set aside flat on the floor next to the snail, unused. The snail looks calm and attentive. Composition: keep the planted foot, the camera and the snail's face grouped tightly in the center with generous padding on all sides; the edges are plain ivory floor and background so a centered crop still works. Keep the bottom-right corner plain ivory background. No title, no text, no letters, no numbers, no logos, no watermark, no speech bubbles, no arrows."
+    },
+    {
+      "name": "B",
+      "tool": "chatgpt-web",
+      "size": "1672×941",
+      "selected": false,
+      "prompt": "Generate an image. Create a 16:9 cover illustration for a blog post about judging how a game character's animation looks by filming it under the same conditions every time, instead of measuring it with numbers. The attached image of a single green snail with a lime spiral shell is the character reference. Keep its identity exactly: dark green body, lime-green spiral shell, two round antennae, ivory eyes, small mouth, chunky rounded proportions. The attached clay scene with envelopes defines only the rendering style: soft clay-like 3D, warm ivory background, soft lighting, grounded shadows, simple rounded props. Do not copy its envelopes, numbers, paths or question mark. Scene: an eye-level wide shot of a small clay film set on a plain ivory studio floor. A circular clay dolly rail runs around the middle of the set like a ring seen in perspective. In the exact center of the ring, a plain, featureless clay mannequin is frozen mid-run on a round floor mark; it has no face, armor, weapon or costume. On the near side of the ring, just right of center, the snail rides a small rounded camera cart on the rail, seen in three-quarter front view so its face is visible, both hands on a chunky clay movie camera that points inward at the mannequin; a small red recording light glows on the camera. The rail keeps the camera at the same distance from the mannequin all the way round. The snail looks calm and focused. Composition: the ring, the mannequin and the snail on its cart form one compact circular group in the center with generous padding on all sides; the edges are plain ivory floor and background so a centered crop still works. Keep the bottom-right corner plain ivory background. No title, no text, no letters, no numbers, no logos, no watermark, no speech bubbles, no arrows.",
+      "review": "원형 레일 위 카메라 수레를 탄 달팽이가 달리는 마네킹을 찍는 장면. 같은 조건으로 찍는다는 점은 보이지만 수치에서 영상으로 바꿨다는 점이 드러나지 않고, 작은 캐릭터와 넓은 바닥이 연사 동기화 글의 커버와 인상이 비슷했다. 사용자가 A를 골랐다."
+    }
+  ],
+  "prompt": "Generate an image. Create a 16:9 cover illustration for a blog post about judging how a game character's animation looks by filming it under the same conditions every time, instead of measuring it with numbers. The attached image of a single green snail with a lime spiral shell is the character reference. Keep its identity exactly: dark green body, lime-green spiral shell, two round antennae, ivory eyes, small mouth, chunky rounded proportions. The attached clay scene with envelopes defines only the rendering style: soft clay-like 3D, warm ivory background, soft lighting, grounded shadows, simple rounded props. Do not copy its envelopes, numbers, paths or question mark. Scene: the camera sits at floor level, very low, looking across a plain ivory studio floor. In the foreground, slightly left of center, are the lower legs and feet of a plain, featureless clay mannequin caught mid-stride, one foot planted flat on the floor and the other lifting off; the mannequin is cut off at the knees by the top of the frame and has no face, armor, weapon or costume. A little behind it, right of center and in sharp focus, the snail crouches low behind a small rounded clay movie camera on a short tripod, one eye pressed to the viewfinder, the lens aimed straight at the planted foot; a small red recording light glows on the camera. A small clay ruler lies set aside flat on the floor next to the snail, unused. The snail looks calm and attentive. Composition: keep the planted foot, the camera and the snail's face grouped tightly in the center with generous padding on all sides; the edges are plain ivory floor and background so a centered crop still works. Keep the bottom-right corner plain ivory background. No title, no text, no letters, no numbers, no logos, no watermark, no speech bubbles, no arrows.",
+  "iterations": 1,
+  "export": "ChatGPT 웹 원본 1672×941 PNG를 sharp로 1600×900 webp(quality 85)로 변환했다. cwebp가 설치돼 있지 않아 pnpm cover apply 대신 썼다. 재생성이나 수정 요청 없이 첫 결과를 사용했다.",
+  "validation": {
+    "commands": {
+      "pnpm check": "PASS: 0 errors, 0 warnings, 0 hints",
+      "pnpm type-check": "PASS",
+      "pnpm build": "PASS"
+    },
+    "visualReview": "pnpm dev 기준 데스크톱 목록형(1440px, 카드 210×232)에서는 좌우가 잘려 디딘 발, 카메라, 달팽이 얼굴과 껍질 일부가 보이고 자와 들린 발은 잘린다. 그리드형(310×155)에서는 위아래가 조금 잘리고 장면 전체가 보인다. 모바일(375px)에서는 장면 전체가 보인다."
+  }
+}

@@ -1,0 +1,58 @@
+<svg viewBox="0 0 960 500" width="960" height="500" role="img" lang="ko" xmlns="http://www.w3.org/2000/svg">
+<title>결정함으로 질문과 답이 오가는 흐름</title>
+<desc>스펙마다 코디네이터 세션이 질문 조각을 inbox의 자기 줄 폴더에 넣는다. 관리 세션이 merge.py add로 조각을 결정함 한 장에 합친다. 이때 질문 id 앞에 줄 이름을, 꼬리표 앞에 줄 이름표를 붙이고 자료 경로만 고친다. 사용자는 결정함 한 장에서 고르고 답했다고 알린다. 관리 세션은 줄마다 고른 답과 메모를 원문 그대로 그 줄의 코디네이터에 전하고, 전한 질문은 merge.py drop으로 다음 판에서 내린다.</desc>
+<defs><marker id="ah" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker><marker id="ar" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#b45309"/></marker></defs>
+<rect width="100%" height="100%" rx="12" fill="#f8fafc"/>
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif">
+<text x="40" y="44" font-size="14" font-weight="700" fill="#334155">스펙마다 코디네이터</text>
+<g font-size="13" fill="#1e293b">
+<rect x="40" y="60" width="180" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="56" y="84" font-weight="700">카메라 스펙</text><text x="56" y="102" font-size="12" fill="#64748b">코디네이터 세션</text>
+<rect x="40" y="128" width="180" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="56" y="152" font-weight="700">몸 충돌 스펙</text><text x="56" y="170" font-size="12" fill="#64748b">코디네이터 세션</text>
+<rect x="40" y="196" width="180" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="56" y="220" font-weight="700">패턴 스펙</text><text x="56" y="238" font-size="12" fill="#64748b">코디네이터 세션</text>
+</g>
+<text x="270" y="44" font-size="14" font-weight="700" fill="#334155">inbox/&lt;줄&gt;/</text>
+<g font-size="12" fill="#1e293b">
+<rect x="270" y="60" width="170" height="52" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="284" y="83">camera/questions.json</text><text x="284" y="100" fill="#64748b">v/ 영상, 그림</text>
+<rect x="270" y="128" width="170" height="52" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="284" y="151">body/questions.json</text><text x="284" y="168" fill="#64748b">v/ 영상, 그림</text>
+<rect x="270" y="196" width="170" height="52" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="284" y="219">patterns/questions.json</text><text x="284" y="236" fill="#64748b">v/ 영상, 그림</text>
+</g>
+<g stroke="#64748b" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+<line x1="220" y1="86" x2="266" y2="86"/><line x1="220" y1="154" x2="266" y2="154"/><line x1="220" y1="222" x2="266" y2="222"/>
+<path d="M440 86 C 480 86, 480 150, 512 150"/><line x1="440" y1="154" x2="512" y2="154"/><path d="M440 222 C 480 222, 480 158, 512 158"/>
+</g>
+<rect x="516" y="104" width="150" height="100" rx="10" fill="#ffffff" stroke="#94a3b8"/>
+<text x="532" y="132" font-size="13" font-weight="700" fill="#1e293b">관리 세션</text>
+<text x="532" y="154" font-size="12" fill="#334155" font-family="ui-monospace, 'Cascadia Code', monospace">merge.py add</text>
+<text x="532" y="174" font-size="11" fill="#64748b">id 앞에 줄 이름</text>
+<text x="532" y="190" font-size="11" fill="#64748b">꼬리표 앞에 줄 이름표</text>
+<line x1="666" y1="154" x2="716" y2="154" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="720" y="60" width="200" height="190" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+<text x="736" y="86" font-size="14" font-weight="700" fill="#065f46">결정함 한 장</text>
+<g font-size="12" fill="#1e293b">
+<rect x="736" y="100" width="168" height="38" rx="6" fill="#ffffff" stroke="#a7f3d0"/><text x="748" y="124">카메라 · AC12</text>
+<rect x="736" y="146" width="168" height="38" rx="6" fill="#ffffff" stroke="#a7f3d0"/><text x="748" y="170">몸 충돌 · 구현 뒤 비교</text>
+<rect x="736" y="192" width="168" height="38" rx="6" fill="#ffffff" stroke="#a7f3d0"/><text x="748" y="216">패턴 · 승인</text>
+</g>
+<line x1="820" y1="250" x2="820" y2="300" stroke="#b45309" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="720" y="304" width="200" height="66" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+<text x="736" y="330" font-size="13" font-weight="700" fill="#92400e">사용자</text>
+<text x="736" y="352" font-size="12" fill="#78350f">한 장에서 고르고 "답했어"</text>
+<path d="M720 337 C 640 337, 620 337, 592 337" stroke="#b45309" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<rect x="400" y="300" width="188" height="88" rx="10" fill="#ffffff" stroke="#94a3b8"/>
+<text x="416" y="326" font-size="13" font-weight="700" fill="#1e293b">관리 세션</text>
+<text x="416" y="348" font-size="12" fill="#334155">줄마다 답과 메모를</text>
+<text x="416" y="366" font-size="12" fill="#334155">원문 그대로 전한다</text>
+<path d="M400 344 C 200 344, 130 330, 130 252" stroke="#b45309" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<text x="150" y="300" font-size="12" fill="#92400e">고른 답 + 메모</text>
+<rect x="400" y="404" width="188" height="56" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="416" y="428" font-size="12" fill="#334155" font-family="ui-monospace, 'Cascadia Code', monospace">merge.py drop</text>
+<text x="416" y="447" font-size="11" fill="#64748b">전한 질문은 다음 판에서 내린다</text>
+<line x1="494" y1="388" x2="494" y2="400" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+</g>
+</svg>

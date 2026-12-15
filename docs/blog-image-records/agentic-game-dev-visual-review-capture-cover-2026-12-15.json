@@ -36,7 +36,11 @@
   "iterations": 1,
   "export": "ChatGPT 웹 원본 1672×941 PNG를 sharp로 1600×900 webp(quality 85)로 변환했다. cwebp가 설치돼 있지 않아 pnpm cover apply 대신 썼다. 재생성이나 수정 요청 없이 첫 결과를 사용했다.",
   "validation": {
-    "commands": {},
+    "commands": {
+      "pnpm check": "PASS: 0 errors, 0 warnings, 0 hints",
+      "pnpm type-check": "PASS",
+      "pnpm build": "PASS"
+    },
     "visualReview": "pnpm dev 기준 데스크톱 목록형(1440px, 카드 210×232)에서는 좌우가 잘려 디딘 발, 카메라, 달팽이 얼굴과 껍질 일부가 보이고 자와 들린 발은 잘린다. 그리드형(310×155)에서는 위아래가 조금 잘리고 장면 전체가 보인다. 모바일(375px)에서는 장면 전체가 보인다."
   }
 }

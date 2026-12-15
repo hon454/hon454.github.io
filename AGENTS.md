@@ -61,6 +61,9 @@ For tasks that create, rewrite, polish, or review authored blog content in
 - For editing or auditing existing prose, then read `.agents/docs/blog-writing/editing.md`.
 - Read `.agents/docs/blog-writing/examples.md` only when examples would help resolve
   voice or genre choices.
+- For posts in the `에이전틱 게임 개발 워크플로우` series, also read
+  `.agents/docs/blog-writing/series/agentic-game-dev-workflow.md`. It holds the
+  series decisions and per-post plan, not voice rules.
 - Before handing off changed prose, read `.agents/docs/blog-writing/evaluation.md`
   and perform its contextual review.
 

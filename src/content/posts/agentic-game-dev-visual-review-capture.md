@@ -1,6 +1,6 @@
 ---
 title: 외관은 영상으로 판정한다, AI 에이전트가 찍는 공용 촬영 도구
-published: 2026-12-15T10:00:00+09:00
+published: 2026-12-15T07:34:00+09:00
 author: Jihoon Jeon
 description: 발 미끄러짐과 상체 방향을 수치 문턱으로 판정하다가 사람의 눈과 어긋난 뒤, 수용 기준을 기능과 외관으로 나누고 외관은 영상으로 판정하게 했다. AI 에이전트가 정해진 구도의 영상을 같은 품질로 찍도록 Unreal Editor MCP 위에 만든 촬영 도구의 설계, 버린 시도, 측정값과 한계를 정리한다.
 tags:
@@ -13,7 +13,7 @@ tags:
 category: 개발 이야기
 series: 에이전틱 게임 개발 워크플로우
 seriesOrder: 1
-draft: true
+draft: false
 lang: ko
 ---
 

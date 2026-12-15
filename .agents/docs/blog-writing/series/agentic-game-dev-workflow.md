@@ -86,7 +86,7 @@ TL;DR:
 
 | 순번 | 글 | 상태 |
 |---|---|---|
-| 1 | 촬영 시스템 | 초안 병합(`agentic-game-dev-visual-review-capture.md`, `draft: true`). 영상 네 개 삽입. 게시 승인 대기 |
+| 1 | 촬영 시스템 | 게시(`agentic-game-dev-visual-review-capture.md`) |
 | 2 | 질문지와 결정함 | 쓰기 전 |
 | 3 | 진행판과 코디네이터 | 쓰기 전 |
 | 4 | 엔진 밖에서 먼저 본다 | 선행 작업 대기 |

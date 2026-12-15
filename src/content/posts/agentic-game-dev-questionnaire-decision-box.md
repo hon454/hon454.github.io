@@ -108,7 +108,7 @@ BossFight는 Unreal Engine 5.9 프리뷰로 보스전 하나를 만드는 개인
 
 ![옆걸음의 꼬리를 몸통을 따라가는 카메라로 본 장면. 왼쪽부터 v7, v8, 원본 걷기 클립](./images/agentic-game-dev-questionnaire/strafe-tail-v7-v8.webp)
 
-<!-- 영상 자리 1: 옆걸음 v7, v8, 원본 걷기 클립의 근접 비교 -->
+<iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/75XN9GvFj3o?loop=1&playlist=75XN9GvFj3o" title="드래곤 옆걸음 v7, v8, 원본 걷기 클립을 머리, 발, 꼬리 줄로 견준 근접 비교 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 나는 이 질문에 `기타`를 고르고 메모를 적었다.
 
@@ -162,7 +162,7 @@ BossFight는 Unreal Engine 5.9 프리뷰로 보스전 하나를 만드는 개인
 
 ![결정함의 한 판. 꼬리표에 줄 이름이 붙어 있고, 영상 셋이 같은 자리와 같은 카메라로 두 값을 좌우에 붙여 보여 준다](./images/agentic-game-dev-questionnaire/decision-box-question.webp)
 
-<!-- 영상 자리 2: 미는 속도 상한 1,800과 4,000의 비교(정면 950cm, 할퀴기 적중 여부) -->
+<iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/_DWm8YV-_t8?loop=1&playlist=_DWm8YV-_t8" title="정면 950cm에 선 플레이어를 두고 미는 속도 상한 1,800과 4,000을 좌우로 견준 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 결정함에는 이틀 남짓 동안 열네 판이 올라갔다. 질문을 넣은 줄은 카메라, 몸 충돌, 패턴 셋이다. 결정함을 연 첫 오후에는 새 질문을 담은 판이 여섯 번 올라왔다. 첫 판은 질문 네 개였고 5분 안에 답이 모였다. 나머지 다섯 판은 새 질문이 하나씩이었고, 올라오고 2분 안팎에 답했다.
 

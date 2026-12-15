@@ -1,0 +1,22 @@
+{
+  "created": "2026-12-16",
+  "branch": "docs/slotbound-seminar-review",
+  "tool": "chatgpt-web",
+  "post": "src/content/posts/slotbound-seminar-review.md",
+  "userDirection": "ChatGPT만 써서 커버 생성. 후보 한 장을 그대로 적용.",
+  "references": [
+    "public/assets/images/logo/steady-spiral-color.png",
+    "src/assets/images/posts/replication-rpc-ordering-cover.webp"
+  ],
+  "assets": [
+    {
+      "path": "src/assets/images/posts/slotbound-seminar-review-cover.webp",
+      "width": 1600,
+      "height": 900,
+      "prompt": "Generate an image. It is a 16:9 cover illustration for a Korean blog post reviewing a seminar by a solo indie developer who built a hit game with AI: AI handled the implementation, while the human kept full control of the direction and the fun. FIXED CONDITIONS: The attached image of a single green snail with a lime spiral shell is the character reference: keep its identity exactly (deep green chunky body, lime-green spiral shell, two round-tipped antennae, ivory oval eyes, small smile, same thick rounded proportions). The attached clay scene with envelopes and numbers defines only the rendering style: soft clay-model 3D illustration, warm ivory background, soft lighting, gentle contact shadows, simple rounded props. Do not copy its envelopes, numbers, path or question marks. Keep the face and key props grouped in the center with generous margins so a center crop still reads; outer edges are plain ivory background. Keep the bottom-right corner plain ivory background. No title, no words, no letters, no logos, no watermark. SCENE: Low camera angle, three-quarter front view, vertical composition. A chunky rounded clay slot machine stands in the center; its three reel windows show simple clay symbols (a small shield, a bow, a star). The snail sits on top of the slot machine, larger than usual and clearly in charge, holding a small rolled-up hand-drawn map and pointing forward with confidence. At the base, a small friendly rounded clay robot (soft gray-blue, no face text) pulls the slot machine lever with both arms, busily doing the work. Only these three key elements: slot machine, snail with map, robot pulling the lever.",
+      "revisions": [],
+      "review": "캐릭터 정체성과 점토 스타일이 기준과 일치하고 문자가 없다. 낮은 시점의 세로 구도로 최근 커버(작업대·선반·흙길)와 구별된다. 오른쪽 로봇은 좁은 중앙 크롭에서 일부 잘릴 수 있다. 원본 1672×941 PNG를 중앙 16:9로 잘라 sharp로 1600×900 WebP(q85)로 변환했다."
+    }
+  ],
+  "rejected": []
+}

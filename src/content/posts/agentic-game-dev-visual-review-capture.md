@@ -29,7 +29,7 @@ BossFight는 Unreal Engine 5.9 프리뷰로 보스전 하나를 만드는 개인
 
 이 방식에서 처음 크게 막힌 곳은 애니메이션의 외관이었다. 에이전트는 화면을 사람처럼 보지 못하기 때문에 처음에는 발 미끄러짐과 자세를 수치 문턱으로 판정했다. 그런데 문턱과 내 눈이 맞지 않았다. 이 글은 외관 판정을 사람에게 돌리고, 판정에 쓸 영상을 에이전트가 매번 같은 조건으로 찍게 만든 과정이다.
 
-<!-- 영상 자리 1: 도구로 찍은 달리기 옆 구도 영상(보통 속도). 업로드 뒤 video-embed iframe으로 바꾼다. -->
+<iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/65Dlfnt74CU" title="촬영 도구로 찍은 달리기 옆 구도 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 수치 문턱이 눈과 어긋났다
 
@@ -114,7 +114,7 @@ launch(call_tool, evidence=EV, name='AC10_run_side', view='side',
 
 보통 속도의 발 확대 영상은 모션 블러 때문에 달리기와 질주에서 발이 흐렸다. 느린 재생본은 선명했다. 그래서 내가 받은 영상 여덟 개 가운데 발 확대 다섯 개는 느린 재생본이었고, 나머지 셋은 보통 속도의 옆 구도였다.
 
-<!-- 영상 자리 2: 달리기 발 확대 느린 재생본. 위 프레임 시트 바로 아래에 둔다. -->
+<iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/48XXy9XHA94" title="달리기 발 확대 구도의 0.25배 느린 재생본" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 영상을 보고 내린 판정은 짧았다.
 
@@ -122,7 +122,7 @@ launch(call_tool, evidence=EV, name='AC10_run_side', view='side',
 
 다음 스펙에 넣어 두었던 미끄러짐 수정 작업(발 키 수정과 원인 진단)을 뺐다. 같은 영상을 보다가 록온 뒤 대각 달리기에서 다리가 버벅이는 느낌이 있다고 말했고, 에이전트가 원인을 측정으로 좁힌 뒤 똑바로 뒤로 달리기와 뒤 대각 달리기를 좌우로 붙인 비교 영상을 만들었다. 판단할 것은 "똑바로 뒤로 달릴 때도 버벅여 보이는가" 하나였고, 답은 "둘다 거슬리지 않는다"였다. 이 항목도 수정 범위에서 뺐다.
 
-<!-- 영상 자리 3: 록온 달리기 똑바로 뒤 대 뒤 대각 비교 영상. 화면의 영문 설명줄을 다시 합성한 판으로 넣는다. -->
+<iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/VgQMCpU7GjU" title="록온 상태에서 똑바로 뒤로 달리기와 뒤 대각으로 달리기를 좌우로 붙인 비교 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 검증 세션이 도구를 다시 돌려 잰 값은 아래와 같다.
 
@@ -154,7 +154,7 @@ launch(call_tool, evidence=EV, name='AC10_run_side', view='side',
 
 `full`에서 서 있는 기사는 화면 세로의 38%를 차지하고 `body`에서는 53%다. 동작마다 크기를 바꾸는 안과 가로 화면을 쓰는 안도 있었지만, 나는 `full` 하나를 표준으로 골랐다. 모든 동작을 같은 크기로 찍어 영상끼리 견주는 쪽이다. 구도를 고치는 동안 손과 무기를 확대할 때 본을 따라가는 카메라도 시험했는데, 배경이 크게 흔들려 보기 어렵다고 판단해 버렸다. 옆 구도에 이어 위와 확대 구도의 시야각 계산도 같은 방식으로 고쳤고, 이 교정은 촬영 도구와 그 문서에 커밋 여덟 개로 들어갔다(첫 커밋 `68d8b94`, 마지막 `4d5d733`).
 
-<!-- 영상 자리 4: 고친 구도(full)로 찍은 약공격 3연타 옆 구도 영상. 위 전후 정지 화면 바로 아래에 둔다. -->
+<iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/J7XCoa077lM" title="약공격 3연타를 고치기 전 구도와 고친 구도로 좌우에 붙인 비교 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 촬영은 한 번에 하나
 

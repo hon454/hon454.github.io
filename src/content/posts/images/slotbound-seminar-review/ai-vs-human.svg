@@ -1,0 +1,29 @@
+<svg viewBox="0 0 960 400" width="960" height="400" role="img" lang="ko" xmlns="http://www.w3.org/2000/svg">
+<title>AI에게 넘긴 것과 사람이 쥔 것</title>
+<desc>슬롯바운드 개발에서 AI에게 넘긴 것은 구현이다. 코드 작성, 오류·버그·최적화·보안, 지침 문서 관리. 사람이 끝까지 쥔 것은 방향이다. 무엇을 만들지는 아이디어를 여러 번 반박해 정했고, 무엇이 재미있는지는 재미가 없어 두 번 갈아엎으며 판단했고, 어디서 AI 티가 나는지는 캡슐 아트 선별과 픽셀 후보정으로 직접 판단했다.</desc>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e2e8f0" stroke-width="0.5"/></pattern></defs>
+<rect width="100%" height="100%" fill="#f8fafc"/><rect width="100%" height="100%" fill="url(#g)"/>
+<text x="40" y="40" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="17" font-weight="800" fill="#0f172a">AI에게 넘긴 것</text>
+<text x="440" y="40" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace, Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748b">구현</text>
+<rect x="40" y="62" width="400" height="86" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+<text x="240" y="100" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">코드 작성</text>
+<text x="240" y="124" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12.5" fill="#475569">에디터 없는 Love2D, 코딩은 전부 AI</text>
+<rect x="40" y="168" width="400" height="86" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+<text x="240" y="206" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">오류 · 버그 · 최적화 · 보안</text>
+<text x="240" y="230" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12.5" fill="#475569">상황을 명확히 설명하고 맡김</text>
+<rect x="40" y="274" width="400" height="86" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+<text x="240" y="312" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">지침 문서</text>
+<text x="240" y="336" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12.5" fill="#475569">원하는 것을 추가하게만 하고 읽지 않음</text>
+<text x="520" y="40" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="17" font-weight="800" fill="#0f172a">사람이 쥔 것</text>
+<text x="920" y="40" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace, Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748b">방향</text>
+<rect x="520" y="62" width="400" height="86" rx="10" fill="#e8f7ee" stroke="#16a34a" stroke-width="1.6"/>
+<text x="720" y="100" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">무엇을 만들지</text>
+<text x="720" y="124" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12.5" fill="#475569">아이디어를 여러 번 반박</text>
+<rect x="520" y="168" width="400" height="86" rx="10" fill="#e8f7ee" stroke="#16a34a" stroke-width="1.6"/>
+<text x="720" y="206" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">무엇이 재미있는지</text>
+<text x="720" y="230" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12.5" fill="#475569">재미가 없어 두 번 갈아엎음</text>
+<rect x="520" y="274" width="400" height="86" rx="10" fill="#e8f7ee" stroke="#16a34a" stroke-width="1.6"/>
+<text x="720" y="312" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">어디서 AI 티가 나는지</text>
+<text x="720" y="336" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif" font-size="12.5" fill="#475569">캡슐 아트 선별 · 픽셀 후보정</text>
+<line x1="480" y1="62" x2="480" y2="360" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
+</svg>

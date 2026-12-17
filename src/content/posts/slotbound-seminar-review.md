@@ -3,8 +3,8 @@ title: "구현은 AI에게, 방향은 사람이: 슬롯바운드 개발 세미�
 published: 2026-12-16
 image: ../../assets/images/posts/slotbound-seminar-review-cover.webp
 description: 슬롯바운드 개발자 김민 대표의 세미나에서 들은 아이디어 선정, AI 아트 파이프라인, 캡슐 아트와 스팀 페이지, AI 활용 태도를 정리하고, 구현을 AI에 맡기고 재미에 집중한 방식에 대한 생각을 적는다.
-tags: [ai, agentic-coding, game-development, steam]
-category: 개발 이야기
+tags: [ai, agentic-coding, game-development, slot-bound]
+category: 행사 후기
 draft: false
 ---
 
@@ -99,6 +99,8 @@ draft: false
 질의응답에서 기술적인 질문이 나오면 대표는 대체로 모른다고 답했다. 오류, 버그, 최적화, 보안은 모두 AI에게 상황을 명확히 설명하고 맡겼다고 한다. 엔진은 에디터가 없어 코딩을 전부 AI에게 맡길 수 있는 Love2D를 골랐다.
 
 지침 문서도 AI가 먼저 만들자고 해서 그런 것이 있다는 걸 알았고, 원하는 것을 계속 추가하게 했을 뿐 직접 열어 읽어 본 적은 없다고 했다. Git은 최근에야 쓰기 시작했고, 세션은 응답이 느려지면 넘어가는 정도였다.
+
+AI로 개발하면 AI slop이 만들어지던데 그건 어떻게 관리하느냐는 질문도 나왔다. 대표는 "제 게임은 처음부터 AI slop이 아니었습니다"라고 답했다. 질의응답에서 가장 기억에 남는 말이다. 흔히 말하는 원샷 프롬프트로 뽑아낸 게임이 아니라 조사와 기획에 엄청난 시간을 들였고, 메카닉과 비주얼의 틀이 어느 정도 잡힌 프로토타입에서 출발했기 때문에 그렇게 말할 수 있었던 것 같다.
 
 ## 내가 느낀 점
 

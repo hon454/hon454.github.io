@@ -1,6 +1,7 @@
 ---
 title: 사람의 판단은 보이고 들리는 것에 쓴다, AI 에이전트가 묻는 질문지와 결정함
 published: 2026-12-15T20:51:00+09:00
+image: ../../assets/images/posts/agentic-game-dev-questionnaire-decision-box-cover.webp
 author: Jihoon Jeon
 description: AI 에이전트가 사람에게 정할 값을 묻는 방식을 채팅 문답에서 질문지 한 장으로, 다시 결정함 한 장으로 바꾼 과정이다. 밸런스 값은 에이전트의 추천으로 정하고 화면과 소리로 드러나는 값만 영상이나 그림과 함께 묻는 규칙, 질문지 스킬의 설계, 결정함의 구조와 한계를 정리한다.
 tags:

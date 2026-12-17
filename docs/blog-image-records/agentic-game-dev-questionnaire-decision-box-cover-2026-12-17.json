@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-17",
+  "post": "src/content/posts/agentic-game-dev-questionnaire-decision-box.md",
+  "scope": "cover",
+  "tool": "chatgpt-web",
+  "userDirection": "ChatGPT로만 후보 두 장을 만들고 사용자가 고른다. 다른 게임의 이름·캐릭터·화면, 구매 에셋, 실존 인물, 개인 정보와 그림 속 글자는 넣지 않는다.",
+  "asset": "src/assets/images/posts/agentic-game-dev-questionnaire-decision-box-cover.webp",
+  "dimensions": {
+    "width": 1600,
+    "height": 900
+  },
+  "references": [
+    "public/assets/images/logo/steady-spiral-color.png",
+    "src/assets/images/posts/replication-rpc-ordering-cover.webp"
+  ],
+  "concept": "에이전트가 영상과 그림을 나란히 붙인 질문지를 만들고 사람이 보고 하나를 고르는 순간 하나. 작은 회색 로봇이 영상(재생 삼각형)과 그림(해와 언덕) 두 화면이 있는 카드를 건네고, Steady Spiral 달팽이가 선택한 쪽 버튼을 눌러 연두색으로 빛나게 한다. 질문 내용, 결정함의 구조, 밸런스 값과 시청각 값의 구분은 다루지 않는다.",
+  "differentiation": "시리즈 1편(바닥 높이 시점, 큰 마네킹 발과 뒤쪽 작은 캐릭터)과 최근 커버(슬롯머신 세로 구도, 아이소메트릭 탑뷰)와 견줘 카메라(약간 높은 3/4 중근접)와 캐릭터 크기(화면 오른쪽에서 큰 비중을 차지하는 달팽이)를 다르게 잡았다. 시리즈 연속성은 같은 점토 질감과 회색 로봇 정도로 약하게 두었다.",
+  "candidates": [
+    {
+      "name": "A",
+      "tool": "chatgpt-web",
+      "size": "1672×941",
+      "selected": true,
+      "prompt": "Generate an image. Create a 16:9 cover illustration for a blog post about how an AI agent asks a human to decide values that can be seen and heard: instead of describing options in words, the agent puts the options side by side as short videos and pictures, and the human watches them and simply picks one. The attached image of a single green snail with a lime spiral shell is the character reference. Keep its identity exactly: dark green body, lime-green spiral shell, two round antennae, ivory eyes, small mouth, chunky rounded proportions. The attached clay scene with envelopes defines only the rendering style: soft clay-like 3D, warm ivory background, soft lighting, grounded shadows, simple rounded props. Do not copy its envelopes, numbers, paths or question mark. Scene: a slightly high three-quarter camera, medium close-up, with the snail large in the frame, right of center, seen in three-quarter front view so its face is visible. In front of it stands one chunky rounded clay card, upright like a small tablet, with exactly two screens side by side. The left screen shows a simple clay play-button triangle, the right screen shows a simple clay picture of a round sun over a green hill. Under the two screens sit two big round clay buttons. The snail is pressing the right button with one hand, with a happy decided expression, and that button glows lime green. At the far left edge, much smaller, a small plain grey clay robot with a rounded visor head stands holding up the card from behind with both hands, offering it to the snail. Only these three things appear: the snail, the two-screen card with its buttons, and the small robot. No game characters, no dragon, no weapons, no real-world brands. Composition: keep the snail's face, the card and the pressed button grouped tightly in the center with generous padding on all sides; the edges are plain ivory floor and background so a centered crop still works. Keep the bottom-right corner plain ivory background. No title, no text, no letters, no numbers, no logos, no watermark, no speech bubbles, no arrows.",
+      "review": "사용자가 선택했다. 캐릭터 정체성, 글의 '에이전트가 영상과 그림으로 묻고 사람이 고른다'는 흐름이 한 장면에 드러난다. 그림 속 글자는 없다."
+    },
+    {
+      "name": "B",
+      "tool": "chatgpt-web",
+      "size": "1672×941",
+      "selected": false,
+      "prompt": "Generate another image with the same references and the same rules (the snail identity from the character reference, the clay rendering style only from the style reference, no copied props from it). 16:9 cover, same blog post topic: an AI agent shows a human options as videos and pictures side by side, and the human simply watches and picks. Scene, a completely different composition from the previous image: a symmetrical, frontal, eye-level wide shot on a plain ivory floor. Two tall, upright, rounded clay screens stand side by side in the center like a diptych, a small gap between them. The left screen shows a simple clay play-button triangle on a soft blue field, the right screen shows a simple clay sun over a green hill. The snail is small and sits in the foreground at the bottom center, seen from slightly behind and to the side in three-quarter back view so its face is partly visible, antennae tilted toward the right screen; it holds up one round lime-green clay token in its hand, about to place it at the foot of the right screen, where a small round lime-green dish waits. The snail looks curious and decided. No robot in this one. Only these three things appear: the two screens, the lime token with its dish, and the snail. No game characters, no dragon, no weapons, no real-world brands. Composition: keep the two screens and the snail grouped tightly in the center with generous padding on all sides; the edges are plain ivory floor and background so a centered crop still works. Keep the bottom-right corner plain ivory background. No title, no text, no letters, no numbers, no logos, no watermark, no speech bubbles, no arrows.",
+      "review": "좌우 대칭이라 크롭에는 안전했다. 달팽이가 뒷모습이라 얼굴이 반쪽만 보이고, 묻는 쪽(에이전트)이 그려지지 않아 탈락했다."
+    }
+  ],
+  "iterations": 1,
+  "export": "ChatGPT 웹 원본 1672×941 PNG를 sharp로 1600×900 webp(quality 85)로 변환했다. cwebp가 설치돼 있지 않아 pnpm cover apply 대신 썼고, 프런트매터 image와 pnpm lqips는 같은 방식으로 적용했다."
+}

@@ -92,7 +92,7 @@ TL;DR:
 |---|---|---|
 | 1 | 촬영 시스템 | 게시(`agentic-game-dev-visual-review-capture.md`) |
 | 2 | 질문지와 결정함 | 게시(`agentic-game-dev-questionnaire-decision-box.md`) |
-| 3 | 진행판과 코디네이터 | 쓰기 전 |
+| 3 | 진행판과 코디네이터 | 초안(`agentic-game-dev-board-coordinator.md`, `draft: true`) |
 | 4 | 엔진 밖에서 먼저 본다 | 선행 작업 대기 |
 
 제목은 편마다 쓸 때 정한다.
@@ -143,6 +143,8 @@ TL;DR:
 - 근거: `docs/architecture/workspaces.md`, `Tools/SessionStart.ps1`, `G:\BossFightShared\Notes\`의 `boards/`, `overnight-*/`, `day-*/`, `docs/specs/archive/2026-12-14-dragon-combat-ai.md`의 진행판 규칙.
 - 겹치는 기존 글: `unreal-engine-5-8-mcp-and-agentic-game-development`가 워크트리마다 에디터와 포트가 필요하다는 제약을 적었다. 이 글은 실제로 어떻게 풀었는지를 쓴다(워크트리별 MCP 포트).
 - 가장 최근에 생긴 방식이라 마지막에 가깝게 쓴다. 쓸 때 그 사이의 사례를 더한다.
+- 초안을 쓰며 원본에서 확인한 흐름(2026-12-17): 코디네이터 패턴 조사 → 밤샘 진행 파일 하나 → 앱이 사용자 턴 밖에서 새 세션을 거절해 대기 세션과 GO/DONE 신호 파일 → ChatGPT·Gemini 검토 뒤 상주 코디네이터 폐기, `board.md`와 세션 시작 훅 → 같은 날 밤 줄마다 STATUS 파일과 첫 종합 진행판(HTML 아티팩트) → 밤샘판·주간판 → 스펙별 아티팩트 진행판. 위 "흐름"의 "외부 사례 조사"는 신호 파일보다 앞이고, 두 번째 검토(ChatGPT·Gemini)가 훅보다 앞이다.
+- 검증 세션 사례는 플레이어 피격 등급 AC6(한 틱 겹침)을 썼다. 구현 세션은 통과로 적었고, 검증 세션도 처음에는 통과 9로 냈다가 밤샘 세션의 재는 법 주의를 받고 실패로 고쳤다. 사용자는 기준의 글을 고쳐 받아들였다. 이 순서를 줄이지 않는다.
 
 ### 4. 엔진 밖에서 먼저 본다
 

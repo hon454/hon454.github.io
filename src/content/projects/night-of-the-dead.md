@@ -330,7 +330,7 @@ ULFCharacterFiringAttackComponent ── 조준 알파, ADS 카메라 전환, �
 - 좀비 최적화
 - 네트워크 최적화 (Replication Graph, Net Dormancy 적용)
 - Destructible Mesh 시스템 재구성
-- 네비게이션 인보커 최적화
+- 내비게이션 인보커 최적화
 - 에셋 사전 로딩 시스템 구현
 
 [개발 업데이트 #09](https://steamcommunity.com/games/1377380/announcements/detail/3632746453304905737?snr=1_5_9_)

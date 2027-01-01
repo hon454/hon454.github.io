@@ -1,0 +1,34 @@
+<svg viewBox="0 0 640 508" width="640" height="508" role="img" lang="ko" xmlns="http://www.w3.org/2000/svg">
+<title>내 차례를 기다리는 줄이 옮겨 간 자리</title>
+<desc>세 단계를 위에서 아래로 놓았다. 처음에는 스펙, 구현, 검증, 정리 세션 사이마다 내 승인이 있었다. 그다음에는 스펙 승인 뒤 구현, 리뷰, 병합이 한 번에 이어졌다. 지금은 병합된 일감들이 한 판 플레이 앞에서 기다린다.</desc>
+<defs><marker id="s" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#64748b"/></marker><marker id="h" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#b45309"/></marker></defs>
+<rect width="100%" height="100%" rx="12" fill="#f8fafc"/>
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif">
+<text x="28" y="44" font-size="20" fill="#1e293b" font-weight="700">처음: 단계마다 세션</text>
+<rect x="28" y="62" width="92" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="74.0" y="96.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">스펙</text>
+<circle cx="151" cy="90" r="20" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="151" y="97" font-size="19" fill="#7c3f06" font-weight="700" text-anchor="middle">나</text>
+<rect x="182" y="62" width="92" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="228.0" y="96.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">구현</text>
+<circle cx="305" cy="90" r="20" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="305" y="97" font-size="19" fill="#7c3f06" font-weight="700" text-anchor="middle">나</text>
+<rect x="336" y="62" width="92" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="382.0" y="96.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">검증</text>
+<circle cx="459" cy="90" r="20" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="459" y="97" font-size="19" fill="#7c3f06" font-weight="700" text-anchor="middle">나</text>
+<rect x="490" y="62" width="92" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="536.0" y="96.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">정리</text>
+<text x="28" y="148" font-size="17" fill="#7c3f06">다음 세션을 띄울 때마다 내 승인 앞에서 선다</text>
+<line x1="28" y1="174" x2="612" y2="174" stroke="#cbd5e1"/>
+<text x="28" y="212" font-size="20" fill="#1e293b" font-weight="700">그다음: 공장장과 서브에이전트</text>
+<rect x="28" y="230" width="92" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="74.0" y="264.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">스펙</text>
+<circle cx="151" cy="258" r="20" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="151" y="265" font-size="19" fill="#7c3f06" font-weight="700" text-anchor="middle">나</text>
+<rect x="182" y="230" width="280" height="56" rx="10" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/><text x="322.0" y="264.3" font-size="18" fill="#3730a3" font-weight="700" text-anchor="middle">구현 → 리뷰 → 병합</text>
+<path d="M462 258 H 500" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="504" y="230" width="108" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="558.0" y="264.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">다음 일감</text>
+<text x="28" y="316" font-size="17" fill="#3730a3">보고 고를 것이 없으면 병합까지 이어진다</text>
+<line x1="28" y1="342" x2="612" y2="342" stroke="#cbd5e1"/>
+<text x="28" y="380" font-size="20" fill="#1e293b" font-weight="700">지금: 줄이 플레이 앞으로 옮겨 갔다</text>
+<rect x="28" y="398" width="70" height="56" rx="10" fill="#ecfdf5" stroke="#4fbf94" stroke-width="1.5"/><text x="63.0" y="432.3" font-size="18" fill="#065f46" font-weight="700" text-anchor="middle">병합</text>
+<rect x="106" y="398" width="70" height="56" rx="10" fill="#ecfdf5" stroke="#4fbf94" stroke-width="1.5"/><text x="141.0" y="432.3" font-size="18" fill="#065f46" font-weight="700" text-anchor="middle">병합</text>
+<rect x="184" y="398" width="70" height="56" rx="10" fill="#ecfdf5" stroke="#4fbf94" stroke-width="1.5"/><text x="219.0" y="432.3" font-size="18" fill="#065f46" font-weight="700" text-anchor="middle">병합</text>
+<rect x="262" y="398" width="70" height="56" rx="10" fill="#ecfdf5" stroke="#4fbf94" stroke-width="1.5"/><text x="297.0" y="432.3" font-size="18" fill="#065f46" font-weight="700" text-anchor="middle">병합</text>
+<path d="M336 426 H 380" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="386" y="398" width="226" height="56" rx="10" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="499.0" y="432.3" font-size="18" fill="#7c3f06" font-weight="700" text-anchor="middle">나: 한 판 플레이</text>
+<text x="28" y="484" font-size="17" fill="#7c3f06">병합은 이어지는데 직접 해 볼 것이 남는다</text>
+</g>
+</svg>

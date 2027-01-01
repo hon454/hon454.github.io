@@ -1,0 +1,27 @@
+<svg viewBox="0 0 640 438" width="640" height="438" role="img" lang="ko" xmlns="http://www.w3.org/2000/svg">
+<title>촬영 줄과 카메라 차이</title>
+<desc>위쪽은 워크트리 둘의 시간표다. 코드와 에셋 작업은 나란히 하지만 촬영은 한쪽이 끝난 뒤 다른 쪽이 한다. 아래쪽은 같은 장면을 다시 찍었을 때 카메라 자리의 최대 차이다. 혼자 찍으면 0.17cm, 에디터 둘이 함께 찍으면 1.96cm다.</desc>
+<defs><marker id="s" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#64748b"/></marker><marker id="h" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#b45309"/></marker></defs>
+<rect width="100%" height="100%" rx="12" fill="#f8fafc"/>
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif">
+<text x="28" y="44" font-size="20" fill="#1e293b" font-weight="700">코드와 에셋은 나란히, 촬영은 한 번에 하나</text>
+<text x="28" y="100" font-size="17" fill="#334155" font-weight="700">워크트리 1</text>
+<text x="28" y="166" font-size="17" fill="#334155" font-weight="700">워크트리 2</text>
+<rect x="130" y="66" width="150" height="52" rx="10" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/><text x="205.0" y="98.0" font-size="17" fill="#3730a3" font-weight="700" text-anchor="middle">코드, 빌드</text>
+<rect x="286" y="66" width="96" height="52" rx="10" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="334.0" y="98.0" font-size="17" fill="#7c3f06" font-weight="700" text-anchor="middle">촬영</text>
+<rect x="388" y="66" width="224" height="52" rx="10" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/><text x="500.0" y="98.0" font-size="17" fill="#3730a3" font-weight="700" text-anchor="middle">다음 일</text>
+<rect x="130" y="132" width="110" height="52" rx="10" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/><text x="185.0" y="163.9" font-size="17" fill="#3730a3" font-weight="700" text-anchor="middle">에셋</text>
+<rect x="246" y="132" width="136" height="52" rx="10" fill="none" stroke="#e0a100" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="314" y="164" font-size="17" fill="#7c3f06" text-anchor="middle">기다림</text>
+<rect x="388" y="132" width="96" height="52" rx="10" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="436.0" y="163.9" font-size="17" fill="#7c3f06" font-weight="700" text-anchor="middle">촬영</text>
+<rect x="490" y="132" width="122" height="52" rx="10" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/><text x="551.0" y="163.9" font-size="17" fill="#3730a3" font-weight="700" text-anchor="middle">다음 일</text>
+<line x1="28" y1="214" x2="612" y2="214" stroke="#cbd5e1"/>
+<text x="28" y="252" font-size="20" fill="#1e293b" font-weight="700">같은 장면을 다시 찍었을 때 카메라 자리의 최대 차이</text>
+<text x="28" y="292" font-size="18" fill="#1e293b">혼자 찍을 때</text>
+<rect x="28" y="304" width="36.4" height="30" rx="4" fill="#4fbf94"/>
+<text x="76" y="326" font-size="19" fill="#1e293b" font-weight="700">0.17cm</text>
+<text x="28" y="370" font-size="18" fill="#1e293b">에디터 둘이 함께 찍을 때</text>
+<rect x="28" y="382" width="420" height="30" rx="4" fill="#e0a100"/>
+<text x="460" y="404" font-size="19" fill="#1e293b" font-weight="700">1.96cm</text>
+</g>
+</svg>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>플레이 확인표가 차고 비는 순서</title>
+<style>
+:root {
+	--bg: #f8fafc; --panel: #ffffff; --line: #cbd5e1; --text: #1e293b; --sub: #526075;
+	--ask-bg: #fffbeb; --ask-line: #e0a100; --ask-text: #7c3f06;
+	--work-bg: #eef2ff; --work-line: #8b9cf5; --work-text: #3730a3;
+	--stop-bg: #fef2f2; --stop-line: #ef8f8f; --stop-text: #9b1c1c;
+	--done-bg: #ecfdf5; --done-line: #4fbf94; --done-text: #065f46;
+	--btn: #1e293b; --btn-text: #ffffff;
+}
+:root.dark {
+	--bg: #1b212c; --panel: #242c3a; --line: #465267; --text: #e5eaf2; --sub: #a9b4c6;
+	--ask-bg: #3a2f14; --ask-line: #b98a1f; --ask-text: #fcdf9a;
+	--work-bg: #2a3056; --work-line: #6c7be0; --work-text: #ccd4ff;
+	--stop-bg: #432427; --stop-line: #b55b5f; --stop-text: #ffc9c9;
+	--done-bg: #17382f; --done-line: #3c9473; --done-text: #b4f0d8;
+	--btn: #e5eaf2; --btn-text: #1b212c;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+	margin: 0; color: var(--text);
+	font: 15px/1.55 Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+	word-break: keep-all; overflow-wrap: anywhere;
+}
+main { background: var(--bg); padding: 16px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+button {
+	font: inherit; font-size: 14px; min-height: 40px; padding: 0 14px; border-radius: 8px; cursor: pointer;
+	background: var(--panel); color: var(--text); border: 1px solid var(--line);
+}
+button.main { background: var(--btn); color: var(--btn-text); border-color: var(--btn); }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible { outline: 3px solid var(--work-line); outline-offset: 2px; }
+.count { margin-left: auto; font-size: 14px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.say { min-height: 6.6em; margin: 12px 0; }
+.say h1 { font-size: 17px; line-height: 1.4; margin: 0 0 4px; }
+.say p { margin: 0; }
+h2 { font-size: 13px; font-weight: 600; margin: 14px 0 6px; color: var(--sub); }
+ul { list-style: none; margin: 0; padding: 0; }
+.items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.items li, .slot {
+	border: 1px solid var(--line); background: var(--panel); border-radius: 8px;
+	font-size: 13px; line-height: 1.35; transition: background-color .35s, border-color .35s, color .35s;
+}
+.items li { padding: 6px 8px; }
+.items small { display: block; font-size: 12px; color: inherit; opacity: .85; }
+.scenes { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, auto); grid-auto-flow: column; gap: 6px 10px; }
+.scene { display: grid; grid-template-columns: 82px 1fr; gap: 6px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 5px 5px 5px 8px; background: var(--panel); transition: border-color .35s; }
+.scene header { font-size: 12px; font-weight: 600; line-height: 1.3; }
+.scene header span { display: block; }
+.scene header span:last-child { color: var(--sub); font-weight: 400; }
+.scene.full { border-color: var(--stop-line); }
+.scene.full header span:last-child { color: var(--stop-text); font-weight: 600; }
+.slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+.slot { min-height: 40px; padding: 2px; display: grid; place-items: center; text-align: center; font-size: 12px; background: transparent; border-style: dashed; }
+.ask { background: var(--ask-bg) !important; border: 1px solid var(--ask-line) !important; color: var(--ask-text); }
+.work { background: var(--work-bg) !important; border: 1px solid var(--work-line) !important; color: var(--work-text); }
+.stop { background: var(--stop-bg) !important; border: 1px solid var(--stop-line) !important; color: var(--stop-text); }
+.done, .good { background: var(--done-bg) !important; border: 1px solid var(--done-line) !important; color: var(--done-text); }
+.fix { background: var(--stop-bg) !important; border: 1px solid var(--stop-line) !important; color: var(--stop-text); }
+.new { animation: pop .45s ease-out; }
+@keyframes pop { from { transform: scale(.82); opacity: .2; } to { transform: none; opacity: 1; } }
+.note { font-size: 13px; color: var(--sub); margin: 12px 0 0; }
+@media (max-width: 560px) {
+	main { padding: 12px; }
+	.scenes { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; gap: 5px; }
+	.items { grid-template-columns: 1fr 1fr; }
+	.say { min-height: 7.6em; }
+	button { padding: 0 11px; }
+}
+@media (prefers-reduced-motion: reduce) { .new { animation: none; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main>
+	<div class="bar">
+		<button type="button" id="prev">이전</button>
+		<button type="button" id="next" class="main">다음</button>
+		<button type="button" id="play" aria-pressed="false">자동 재생</button>
+		<span class="count" id="count"></span>
+	</div>
+	<div class="say" aria-live="polite"><h1 id="title"></h1><p id="text"></p></div>
+	<h2>플레이 확인표</h2>
+	<div class="scenes" id="scenes"></div>
+	<h2>일감</h2>
+	<ul class="items" id="items"></ul>
+	<p class="note">규칙을 설명하려고 만든 예다. 일감과 물음은 실제 기록이 아니다.</p>
+</main>
+<script>
+(() => {
+	const root = document.documentElement;
+	// The blog switches its theme with a class on <html>. Follow it when this page is inside the post.
+	const media = matchMedia("(prefers-color-scheme: dark)");
+	let host = null;
+	try { if (parent !== window) host = parent.document.documentElement; } catch { host = null; }
+	const theme = () => root.classList.toggle("dark", host ? host.classList.contains("dark") : media.matches);
+	theme();
+	if (host) new MutationObserver(theme).observe(host, { attributes: true, attributeFilter: ["class"] });
+	else media.addEventListener("change", theme);
+
+	const SCENES = ["타이틀과 시작", "인트로", "배경과 이동", "브레스와 화염구", "몸 공격", "겉모습과 상처", "카메라와 조작", "소리와 음악"];
+	const BODY = 4, CAM = 6, SOUND = 7;
+	const ITEMS = {
+		A: ["착지 먼지", "몸 공격"], B: ["카메라 흔들림", "카메라와 조작"], C: ["착지 먼지 다시", "몸 공격"],
+		D: ["돌진 예고", "몸 공격"], E: ["포효 떨림", "몸 공격"], F: ["꼬리 속도", "몸 공격"],
+		G: ["브레스 소리", "소리와 음악"], H: ["저장 버그", "장면 없음"], I: ["예고 고치기", "몸 공격"],
+	};
+	const STATE = { wait: "대기", work: "진행 중", done: "끝", stop: "멈춤" };
+	const ask = (t) => ["ask", t], work = (t) => ["work", t], good = (t) => ["good", `${t} 좋다`], fix = (t) => ["fix", `${t} 고친다`];
+	const STEPS = [
+		["빈 확인표", "한 판에서 만나는 순서로 장면을 여덟 개 둔다. 장면마다 자리는 셋이다. 일감에는 그 일감이 바꾸는 장면을 미리 적는다.", {}, {}],
+		["시작한 일감이 자리를 잡는다", "착지 먼지와 카메라 흔들림을 시작한다. 아직 물음은 없지만 진행 중인 일감도 자기 장면에서 한 자리를 차지한다.", { A: "work", B: "work" }, { [BODY]: [work("착지 먼지")], [CAM]: [work("카메라 흔들림")] }],
+		["끝나면 물음이 남는다", "일감이 병합되면 그 자리에 플레이하며 볼 물음이 남는다. 일감 하나는 장면마다 물음을 하나만 올린다.", { A: "done", B: "done" }, { [BODY]: [ask("먼지 양")], [CAM]: [ask("흔들림 세기")] }],
+		["같은 것을 다시 바꾸면 물음도 바뀐다", "착지 먼지를 한 번 더 고쳤다. 새 물음이 옛 물음을 대신하므로 차지한 자리는 그대로 하나다.", { A: "done", B: "done", C: "done" }, { [BODY]: [ask("새 먼지 양")], [CAM]: [ask("흔들림 세기")] }],
+		["물음이 셋이면 장면이 찬다", "돌진 예고와 포효 떨림이 끝나 몸 공격 장면의 물음이 셋이 됐다. 이 장면은 더 받지 않는다.", { A: "done", B: "done", C: "done", D: "done", E: "done" }, { [BODY]: [ask("새 먼지 양"), ask("예고 길이"), ask("떨림 세기")], [CAM]: [ask("흔들림 세기")] }],
+		["그 장면의 일감만 멈춘다", "꼬리 속도는 몸 공격 장면을 바꾸므로 시작하지 않는다. 브레스 소리와 저장 버그는 다른 장면이거나 장면이 없어서 계속한다.", { A: "done", B: "done", C: "done", D: "done", E: "done", F: "stop", G: "work", H: "work" }, { [BODY]: [ask("새 먼지 양"), ask("예고 길이"), ask("떨림 세기")], [CAM]: [ask("흔들림 세기")], [SOUND]: [work("브레스 소리")] }],
+		["한 판 플레이를 요청한다", "찬 장면이 생겼으니 사용자에게 한 판을 부탁한다. 이때 다른 장면에 남은 물음도 함께 보여 준다.", { A: "done", B: "done", C: "done", D: "done", E: "done", F: "stop", G: "done", H: "done" }, { [BODY]: [ask("새 먼지 양"), ask("예고 길이"), ask("떨림 세기")], [CAM]: [ask("흔들림 세기")], [SOUND]: [ask("소리 크기")] }],
+		["한 판에서 모두 답한다", "좋다고 한 것은 기록으로, 고칠 것은 새 일감으로 간다. 보지 못한 물음이 있으면 그 물음만 남긴다.", { A: "done", B: "done", C: "done", D: "done", E: "done", F: "stop", G: "done", H: "done", I: "wait" }, { [BODY]: [good("먼지"), fix("예고"), good("떨림")], [CAM]: [good("흔들림")], [SOUND]: [good("소리")] }],
+		["자리가 비면 다시 시작한다", "멈췄던 꼬리 속도를 시작한다. 새로 생긴 일감도 같은 규칙으로 자리를 얻는다.", { A: "done", B: "done", C: "done", D: "done", E: "done", F: "work", G: "done", H: "done", I: "work" }, { [BODY]: [work("꼬리 속도"), work("예고 고치기")] }],
+	];
+
+	const $ = (id) => document.getElementById(id);
+	const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+	let now = Math.min(STEPS.length, Math.max(1, Number(new URLSearchParams(location.search).get("step")) || 1)) - 1;
+	let before = null, timer = 0;
+
+	const draw = () => {
+		const [title, text, state, slots] = STEPS[now];
+		const seen = new Set();
+		const mark = (node, key) => { seen.add(key); if (before && !before.has(key)) node.classList.add("new"); return node; };
+		$("title").textContent = `Step ${now + 1}. ${title}`;
+		$("text").textContent = text;
+		$("count").textContent = `${now + 1} / ${STEPS.length}`;
+		$("prev").disabled = now === 0;
+		$("next").textContent = now === STEPS.length - 1 ? "처음으로" : "다음";
+		$("items").replaceChildren(...Object.entries(ITEMS).filter(([id]) => id !== "I" || state.I).map(([id, [name, scene]]) => {
+			const s = state[id] || "wait";
+			const li = el("li", s === "wait" ? "" : s, name);
+			li.append(el("small", "", `${scene} · ${STATE[s]}`));
+			return mark(li, `i${id}${s}`);
+		}));
+		$("scenes").replaceChildren(...SCENES.map((name, i) => {
+			const list = slots[i] || [];
+			const box = el("section", `scene${list.length === 3 ? " full" : ""}`);
+			const head = el("header");
+			head.append(el("span", "", name), el("span", "", list.length === 3 ? "3 / 3 참" : `${list.length} / 3`));
+			const row = el("div", "slots");
+			for (let k = 0; k < 3; k++) {
+				const [cls, label] = list[k] || ["", ""];
+				const slot = el("div", `slot ${cls}`, label);
+				row.append(label ? mark(slot, `s${i}${cls}${label}`) : slot);
+			}
+			box.append(head, row);
+			return box;
+		}));
+		before = seen;
+	};
+	const stop = () => { clearInterval(timer); timer = 0; $("play").textContent = "자동 재생"; $("play").setAttribute("aria-pressed", "false"); };
+	const go = (n) => { now = (n + STEPS.length) % STEPS.length; draw(); };
+	$("prev").onclick = () => { stop(); if (now) go(now - 1); };
+	$("next").onclick = () => { stop(); go(now + 1); };
+	$("play").onclick = () => {
+		if (timer) return stop();
+		if (now === STEPS.length - 1) go(0);
+		$("play").textContent = "멈춤"; $("play").setAttribute("aria-pressed", "true");
+		timer = setInterval(() => { go(now + 1); if (now === STEPS.length - 1) stop(); }, 4500);
+	};
+	addEventListener("keydown", (e) => {
+		if (e.key === "ArrowRight") $("next").click();
+		if (e.key === "ArrowLeft") $("prev").click();
+	});
+	draw();
+
+	// Give the frame the height of its content, so that the post shows no inner scroll bar.
+	const frame = host && window.frameElement;
+	if (frame) new ResizeObserver(() => { frame.style.height = `${Math.ceil(document.querySelector("main").getBoundingClientRect().height)}px`; }).observe(document.querySelector("main"));
+})();
+</script>
+</body>
+</html>

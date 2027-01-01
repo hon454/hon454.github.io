@@ -1,6 +1,6 @@
 ---
 title: 일감 대기열을 에이전트가 돌린다, run-factory 워크플로우
-published: 2027-01-01T20:31:00+09:00
+published: 2027-01-01T20:42:00+09:00
 image: ../../assets/images/posts/agentic-game-dev-run-factory-cover.webp
 author: Jihoon Jeon
 description: 일감을 대기열에 쌓아 두면 AI 에이전트가 하나씩 골라 구현, 리뷰, 병합까지 이어 가는 run-factory 워크플로우를 만드는 순서다. 상태를 적는 파일, 일감의 형식, 에디터 포트를 하나씩 가진 고정 워크트리 두 개, 서브에이전트로 도는 한 바퀴, 자리를 비울 때의 합의, 플레이 확인이 쌓이지 않게 하는 확인표를 단계마다 이유와 함께 정리한다.
@@ -252,9 +252,7 @@ C++나 에셋을 조립하는 스크립트가 바뀌면 새 서브에이전트�
 - 같은 것을 다시 바꾸면 새 물음이 옛 물음을 대신한다.
 - 장면이 차면 그 장면을 바꾸는 일감만 시작하지 않고, 나에게 한 판을 부탁한다. 다른 장면의 일감과 화면에 드러나지 않는 일감은 계속 돈다.
 
-![몸 공격 장면이 찬 플레이 확인표. 노란 칸은 물음, 파란 칸은 진행 중인 일감](./images/agentic-game-dev-run-factory/play-check-full.webp)
-
-아래에서 한 단계씩 넘겨 볼 수 있다. 블로그용으로 만든 설명 자료이고 일감과 물음은 지어낸 예다.
+아래에서 한 단계씩 넘겨 볼 수 있다. 노란 칸은 물음, 파란 칸은 진행 중인 일감이다. 블로그용으로 만든 설명 자료이고 일감과 물음은 지어낸 예다.
 
 <iframe src="/diagrams/agentic-game-dev-run-factory/play-check.html" title="플레이 확인표가 차고 비는 순서를 한 단계씩 넘겨 보는 설명 자료" loading="lazy" style="width:100%;height:960px;border:0"></iframe>
 

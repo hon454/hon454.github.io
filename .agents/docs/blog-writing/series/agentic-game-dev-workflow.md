@@ -101,7 +101,7 @@ TL;DR:
 | 1 | 촬영 시스템 | 게시(`agentic-game-dev-visual-review-capture.md`) |
 | 2 | 질문지와 결정함 | 게시(`agentic-game-dev-questionnaire-decision-box.md`) |
 | 3 | 진행판과 코디네이터 | 게시(`agentic-game-dev-board-coordinator.md`) |
-| 4 | run-factory 워크플로우 | 초안(`agentic-game-dev-run-factory.md`) |
+| 4 | run-factory 워크플로우 | 게시(`agentic-game-dev-run-factory.md`) |
 | 5 | 엔진 밖에서 먼저 본다 | 선행 작업 대기 |
 
 제목은 편마다 쓸 때 정한다.

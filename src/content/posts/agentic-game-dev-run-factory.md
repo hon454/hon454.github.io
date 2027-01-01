@@ -1,6 +1,7 @@
 ---
 title: 일감 대기열을 에이전트가 돌린다, run-factory 워크플로우
-published: 2027-01-01T20:00:00+09:00
+published: 2027-01-01T20:31:00+09:00
+image: ../../assets/images/posts/agentic-game-dev-run-factory-cover.webp
 author: Jihoon Jeon
 description: 일감을 대기열에 쌓아 두면 AI 에이전트가 하나씩 골라 구현, 리뷰, 병합까지 이어 가는 run-factory 워크플로우를 만드는 순서다. 상태를 적는 파일, 일감의 형식, 에디터 포트를 하나씩 가진 고정 워크트리 두 개, 서브에이전트로 도는 한 바퀴, 자리를 비울 때의 합의, 플레이 확인이 쌓이지 않게 하는 확인표를 단계마다 이유와 함께 정리한다.
 tags:
@@ -13,7 +14,7 @@ tags:
 category: 개발 이야기
 series: 에이전틱 게임 개발 워크플로우
 seriesOrder: 4
-draft: true
+draft: false
 lang: ko
 ---
 

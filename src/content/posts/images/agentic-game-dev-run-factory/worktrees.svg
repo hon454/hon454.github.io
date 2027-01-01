@@ -1,0 +1,35 @@
+<svg viewBox="0 0 640 560" width="640" height="560" role="img" lang="ko" xmlns="http://www.w3.org/2000/svg">
+<title>고정 워크트리 두 개와 에디터 포트</title>
+<desc>위에 main에 고정한 메인 작업 폴더와 포트 8000이 있다. 아래에 고정 워크트리 둘이 있고 에디터 포트는 8001과 8002다. 공장장이 일감을 배정하고 끝난 일감은 main에 병합된다. 에디터 호출은 모두 스크립트 하나를 거치며, 부를 때마다 프로젝트 경로를 확인한다.</desc>
+<defs><marker id="s" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#64748b"/></marker><marker id="h" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#b45309"/></marker></defs>
+<rect width="100%" height="100%" rx="12" fill="#f8fafc"/>
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif">
+<rect x="28" y="24" width="584" height="150" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="48" y="60" font-size="20" fill="#1e293b" font-weight="700">메인 작업 폴더</text>
+<text x="48" y="90" font-size="18" fill="#334155">브랜치: 항상 main</text>
+<text x="48" y="118" font-size="18" fill="#334155">공장장, 상태 파일, 스펙</text>
+<text x="48" y="148" font-size="17" fill="#526075">에디터는 내가 직접 말할 때만 쓴다</text>
+<rect x="482" y="42" width="112" height="52" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/><text x="538.0" y="74.3" font-size="18" fill="#334155" font-weight="700" text-anchor="middle">포트 8000</text>
+<rect x="28" y="262" width="282" height="176" rx="12" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/>
+<text x="48" y="298" font-size="20" fill="#3730a3" font-weight="700">고정 워크트리 1</text>
+<text x="48" y="328" font-size="18" fill="#334155">일감 하나, 작업자 하나</text>
+<text x="48" y="356" font-size="18" fill="#334155">빌드 결과는 남긴다</text>
+<rect x="48" y="374" width="242" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="169.0" y="404.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">에디터 포트 8001</text>
+<path d="M112 174 V 256" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<path d="M226 262 V 180" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<text x="102" y="224" font-size="17" fill="#334155" text-anchor="end">배정</text>
+<text x="236" y="224" font-size="17" fill="#334155">병합</text>
+<rect x="330" y="262" width="282" height="176" rx="12" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/>
+<text x="350" y="298" font-size="20" fill="#3730a3" font-weight="700">고정 워크트리 2</text>
+<text x="350" y="328" font-size="18" fill="#334155">일감 하나, 작업자 하나</text>
+<text x="350" y="356" font-size="18" fill="#334155">빌드 결과는 남긴다</text>
+<rect x="350" y="374" width="242" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="471.0" y="404.3" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">에디터 포트 8002</text>
+<path d="M414 174 V 256" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<path d="M528 262 V 180" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<text x="404" y="224" font-size="17" fill="#334155" text-anchor="end">배정</text>
+<text x="538" y="224" font-size="17" fill="#334155">병합</text>
+<rect x="28" y="462" width="584" height="74" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="320" y="492" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">에디터 호출은 모두 스크립트 하나로 한다</text>
+<text x="320" y="519" font-size="17" fill="#334155" text-anchor="middle">부를 때마다 그 포트의 프로젝트 경로를 확인한다</text>
+</g>
+</svg>

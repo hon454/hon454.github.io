@@ -1,0 +1,36 @@
+<svg viewBox="0 0 640 672" width="640" height="672" role="img" lang="ko" xmlns="http://www.w3.org/2000/svg">
+<title>공장장이 도는 한 바퀴</title>
+<desc>공장장은 상태 파일을 읽고 일감을 고른 뒤 스펙을 써서 내 승인을 받는다. 빈 워크트리에 작업자를 보내고, 돌아온 보고의 근거를 확인한다. 코드가 바뀌었으면 다른 모델의 리뷰어에게 맡긴다. 볼 것이 있으면 내가 후보를 고른다. 병합 스크립트가 조건을 확인해 병합하면 로그를 적고 처음으로 돌아간다.</desc>
+<defs><marker id="s" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#64748b"/></marker><marker id="h" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0,12 5.5,0 11" fill="#b45309"/></marker></defs>
+<rect width="100%" height="100%" rx="12" fill="#f8fafc"/>
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif">
+<text x="236" y="42" font-size="19" fill="#334155" font-weight="700" text-anchor="middle">공장장</text>
+<text x="520" y="42" font-size="19" fill="#334155" font-weight="700" text-anchor="middle">맡는 쪽</text>
+<rect x="72" y="60" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="93.3" font-size="18" fill="#1e293b" font-weight="700">1. 상태 파일을 읽고 일감을 고른다</text>
+<path d="M236 114 V 134" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="72" y="136" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="169.3" font-size="18" fill="#1e293b" font-weight="700">2. 스펙을 쓴다</text>
+<rect x="440" y="136" width="172" height="54" rx="10" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="526.0" y="168.9" font-size="17" fill="#7c3f06" font-weight="700" text-anchor="middle">나: 승인</text>
+<path d="M400 163 H 436" stroke="#b45309" stroke-width="2.2" fill="none" marker-end="url(#h)"/>
+<path d="M236 190 V 210" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="72" y="212" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="245.3" font-size="18" fill="#1e293b" font-weight="700">3. 빈 워크트리에 배정한다</text>
+<rect x="440" y="212" width="172" height="54" rx="10" fill="#eef2ff" stroke="#8b9cf5" stroke-width="1.5"/><text x="526.0" y="244.9" font-size="17" fill="#3730a3" font-weight="700" text-anchor="middle">작업자: 구현</text>
+<path d="M400 239 H 436" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<path d="M236 266 V 286" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="72" y="288" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="321.3" font-size="18" fill="#1e293b" font-weight="700">4. 보고의 근거를 직접 확인한다</text>
+<path d="M236 342 V 362" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="72" y="364" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="397.3" font-size="18" fill="#1e293b" font-weight="700">5. 코드가 바뀌었으면 리뷰를 맡긴다</text>
+<rect x="440" y="364" width="172" height="54" rx="10" fill="#ecfdf5" stroke="#4fbf94" stroke-width="1.5"/><text x="526.0" y="396.9" font-size="17" fill="#065f46" font-weight="700" text-anchor="middle">리뷰어: 다른 모델</text>
+<path d="M400 391 H 436" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<path d="M236 418 V 438" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="72" y="440" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="473.3" font-size="18" fill="#1e293b" font-weight="700">6. 볼 것이 있으면 멈춘다</text>
+<rect x="440" y="440" width="172" height="54" rx="10" fill="#fffbeb" stroke="#e0a100" stroke-width="1.5"/><text x="526.0" y="472.9" font-size="17" fill="#7c3f06" font-weight="700" text-anchor="middle">나: 후보 고르기</text>
+<path d="M400 467 H 436" stroke="#b45309" stroke-width="2.2" fill="none" marker-end="url(#h)"/>
+<path d="M236 494 V 514" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="72" y="516" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="549.3" font-size="18" fill="#1e293b" font-weight="700">7. 조건을 확인하고 병합한다</text>
+<rect x="440" y="516" width="172" height="54" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/><text x="526.0" y="549.0" font-size="17" fill="#334155" font-weight="700" text-anchor="middle">병합 스크립트</text>
+<path d="M400 543 H 436" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<path d="M236 570 V 590" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+<rect x="72" y="592" width="328" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="86" y="625.3" font-size="18" fill="#1e293b" font-weight="700">8. 로그를 적고 일감을 닫는다</text>
+<path d="M72 619 H 36 V 87 H 68" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#s)"/>
+</g>
+</svg>
